@@ -1,7 +1,8 @@
 ```
-using RCall
+using RCall, CSV
 R"library(taltal)"
 highofficer = rcopy(R"highofficer")
+CSV.write("highofficer.csv", highofficer)
 ```
 
 ```
