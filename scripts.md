@@ -7,8 +7,7 @@ CSV.write("highofficer.csv", highofficer)
 
 ```
 using TranscodingStreams, CodecZlib
-text = read("highofficer.csv")
-data = IOBuffer(text)
+data = read("highofficer.csv")
 stream = TranscodingStream(GzipCompressor(), data)
 f = open("highofficer.csv.gz", "w")
 b = read(stream)
